@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/knowledge/clientlibs"/>
+    <filter root="/apps/knowledge/components"/>
+    <filter root="/apps/knowledge/i18n"/>
+</workspaceFilter>
